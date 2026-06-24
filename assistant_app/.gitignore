@@ -1,0 +1,19 @@
+# Python virtualenv & cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Streamlit config and local files
+.streamlit/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db

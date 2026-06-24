@@ -1,0 +1,265 @@
+reate a world-class AI Personal Assistant web application frontend connected to an n8n webhook backend.
+
+Backend Webhook:
+https://harshyadav.app.n8n.cloud/workflow/xrHW3ndTotTP0xKg
+
+Project Name:
+Harsh AI
+
+Owner:
+Harsh Yadav
+
+Objective
+
+Build a modern, premium, production-ready AI assistant frontend similar to ChatGPT, Claude, Perplexity, and Grok combined.
+
+The application should feel like a ₹10 lakh startup product, not a student project.
+
+Use:
+
+Next.js 15
+React 19
+TypeScript
+Tailwind CSS
+Framer Motion
+ShadCN UI
+Lucide Icons
+Responsive Design
+Dark/Light Mode
+Mobile First
+Core Features
+AI Chat Interface
+Real-time chat UI
+Typing animation
+Streaming response simulation
+Markdown rendering
+Code syntax highlighting
+Copy message button
+Regenerate response button
+Message timestamps
+Auto-scroll
+Chat history
+Sidebar
+
+Include:
+
+New Chat
+Chat History
+Saved Notes
+Tasks
+Calendar
+Gmail Summary
+Settings
+
+Collapsible sidebar.
+
+AI Assistant Capabilities Section
+
+Create beautiful cards showing:
+
+Gmail Assistant
+Read emails
+Summarize inbox
+Draft replies
+Calendar Assistant
+Create events
+View schedules
+Manage reminders
+Task Manager
+Create tasks
+Mark completed
+Prioritize work
+Web Search
+Live internet search
+Research mode
+Notes
+Smart note taking
+AI summarization
+
+Use glassmorphism cards with hover animations.
+
+Homepage Hero Section
+
+Show:
+
+Headline:
+
+"Your Personal AI Operating System"
+
+Subheadline:
+
+"Manage Emails, Calendar, Tasks, Notes and Knowledge from one intelligent assistant."
+
+Buttons:
+
+Start Chatting
+Explore Features
+
+Background:
+
+Animated gradient mesh
+Floating AI particles
+Modern futuristic look
+Dashboard Layout
+
+Top Navbar:
+
+Logo
+Search
+Notifications
+User Profile
+Theme Toggle
+
+Main Area:
+
+Chat Window
+AI Insights Panel
+Quick Actions
+
+Right Sidebar:
+
+Upcoming Events
+Recent Emails
+Active Tasks
+AI Suggestions
+Quick Actions
+
+Beautiful action buttons:
+
+Summarize My Emails
+Check Calendar
+Create Meeting
+Add Task
+Search Web
+Save Note
+
+Clicking any button should send the action to the webhook.
+
+Webhook Integration
+
+Create reusable API service.
+
+POST requests to:
+
+https://harshyadav.app.n8n.cloud/workflow/xrHW3ndTotTP0xKg
+
+Request Format:
+
+{
+  "message": "user_input"
+}
+
+Handle:
+
+Loading states
+Error states
+Retry
+Network failure
+Timeout
+Authentication UI
+
+Create beautiful authentication screens:
+
+Login
+Signup
+Forgot Password
+
+Support:
+
+Google Login
+GitHub Login
+
+Modern glassmorphism design.
+
+Design Style
+
+Combine aesthetics from:
+
+ChatGPT
+Claude
+Perplexity
+Linear
+Notion
+Vercel
+
+Use:
+
+Smooth animations
+Premium shadows
+Glass effects
+Micro interactions
+Floating gradients
+
+Color Palette:
+
+Primary:
+#7C3AED
+
+Secondary:
+#06B6D4
+
+Accent:
+#10B981
+
+Background:
+#0B1120
+
+Text:
+#F8FAFC
+
+Advanced Features
+Voice Assistant
+Microphone input
+Voice waveform animation
+Speech-to-text UI
+File Upload
+
+Support:
+
+PDF
+DOCX
+Images
+TXT
+
+Drag and drop upload area.
+
+Personal Memory
+
+Memory dashboard showing:
+
+Saved Preferences
+User Information
+Learned Context
+Analytics
+
+Show:
+
+Total Conversations
+Tasks Completed
+Emails Processed
+Productivity Score
+Performance Requirements
+Lighthouse Score 95+
+Fully Responsive
+SEO Optimized
+Accessibility Compliant
+Lazy Loading
+Error Boundaries
+Suspense Loading
+Production Ready Code Structure
+Deliverables
+
+Generate:
+
+Complete Next.js project structure
+All React components
+Tailwind configuration
+API integration layer
+Authentication pages
+Dashboard pages
+Chat system
+Dark mode support
+Mobile responsive design
+Deployment instructions
+
+Create the entire project as if it will be launched as a funded SaaS startup product tomorrow.
